@@ -1,0 +1,5 @@
+@EstudoApiAspNet_HostAddress = http://localhost:5290
+
+GET {{EstudoApiAspNet_HostAddress}}/api/Contato/1
+
+###
